@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/deep-is/)** | **[npm](https://www.npmjs.com/package/@stackline/deep-is)** | **[Issues](https://github.com/alexandroit/stackline-deep-is/issues)** | **[Repository](https://github.com/alexandroit/stackline-deep-is)**
 
-**Current package version:** `1.0.6`
+**Current package version:** `1.0.7`
 
 ---
+
+## What's new in 1.0.7
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196, CVE-2026-144291), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 2 vulnerabilities (previously 8).
 
 ## Why this package?
 
@@ -38,7 +46,7 @@ is not affiliated with or endorsed by the original authors.
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/deep-is@1.0.6` |
+| Package | `@stackline/deep-is@1.0.7` |
 | Node.js runtime | `>=12` |
 | CommonJS / primary entry | `./index.js` |
 | ES module entry | `./index.mjs` |
